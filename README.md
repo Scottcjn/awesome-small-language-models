@@ -93,8 +93,8 @@ For training, GPU memory requirements are typically higher. Using techniques lik
 ## Tutorials and Guides
 
 - [Fine-tuning with LoRA using Hugging Face Transformers](https://huggingface.co/blog/lora)
-- [Quantization for Transformers with ONNX Runtime](https://huggingface.co/blog/onnx-quantize-transformers)
-- [Deploying Hugging Face Models on CPU with ONNX Runtime](https://huggingface.co/blog/onnx-runtime-inference)
+- [Overview of quantization in Transformers](https://huggingface.co/blog/overview-quantization-transformers)
+- [Accelerating Hugging Face models with ONNX Runtime](https://huggingface.co/blog/ort-accelerating-hf-models)
 - [Optimizing Inference with TensorFlow Lite](https://www.tensorflow.org/lite/performance/best_practices)
 
 ## Community Projects
