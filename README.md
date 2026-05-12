@@ -30,7 +30,6 @@ A curated list of awesome resources, tools, and projects related to small langua
 
 - [Hugging Face Transformers](https://github.com/huggingface/transformers) - State-of-the-art Natural Language Processing for PyTorch and TensorFlow 2.0
 - [Peft](https://github.com/huggingface/peft) - Parameter-Efficient Fine-Tuning (PEFT) methods
-- [Periflow](https://github.com/periflow/periflow) - A framework for deploying large language models
 - [bitsandbytes](https://github.com/TimDettmers/bitsandbytes) - 8-bit CUDA functions for PyTorch
 - [TensorFlow Lite](https://www.tensorflow.org/lite) - A set of tools to help developers run TensorFlow models on mobile, embedded, and IoT devices
 - [ONNX Runtime](https://github.com/microsoft/onnxruntime) - Cross-platform, high performance ML inferencing and training accelerator
